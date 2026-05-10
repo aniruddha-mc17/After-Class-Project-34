@@ -1,0 +1,113 @@
+body{
+    background-color:#efecec;
+}
+.main{
+    text-align:center;
+    color:#393737;
+}
+.balance{
+    color: #393737;
+    text-align:center;
+    background-color:white;
+    border:2px solid rgb(235, 230, 230);
+    box-shadow: 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+.input-area{
+    margin-top:30px;
+    padding-top:17px;
+    padding-bottom:17px;
+    background-color:white;
+    border-radius: 10px;
+}
+.cause{
+    border: 2px solid rgb(235, 230, 230);
+    border-radius: 5px;
+    width:100%;
+    height:50px;
+}
+.input-area-II{
+    padding-top:17px;
+}
+.amount{
+    border: 2px solid rgb(235, 230, 230);
+    border-radius: 5px;
+    width:100%;
+    height: 50px;
+}
+.add-income-background{
+    padding-top:17px;
+}
+.add-income{
+    background-color:rgb(20, 124, 20);
+    width:100%;
+    border-radius:5px;
+    border:2px rgb(20, 124, 20);
+    color:white;
+    padding:10px;
+}
+.add-expense-background{
+    padding-top: 17px;
+}
+.add-expense{
+    background-color: rgb(163, 12, 12);
+    width: 100%;
+    border-radius: 5px;
+    border: 2px rgb(163, 12, 12);
+    color: white;
+    padding: 10px;
+}
+.total-area{
+    display:flex;
+}
+.total-income-background{
+    text-align: left;
+    background-color: white;
+    border: 2px solid rgb(235, 230, 230);
+    box-shadow: 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 550px;
+    float:left;
+}
+.total-expense-background{
+    text-align: left;
+    background-color: white;
+    border: 2px solid rgb(235, 230, 230);
+    box-shadow: 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 550px;
+    float: right;
+}
+.total-expense{
+    text-align:center;
+}
+.total-income{
+    text-align:center;
+}
+.transactions-area{
+    display:flex;
+}
+.income-transactions-background {
+    text-align: left;
+    background-color: white;
+    border: 2px solid rgb(235, 230, 230);
+    box-shadow: 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 550px;
+    float: left;
+}
+.expense-transactions-background {
+    text-align: left;
+    background-color: white;
+    border: 2px solid rgb(235, 230, 230);
+    box-shadow: 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    width: 550px;
+    float: right;
+}
+.income-transactions{
+    color:#139542;
+}
+.expense-transactions{
+    color:rgb(163, 12, 12);
+}

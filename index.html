@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <!-- makes the page responsive on mobile devices by setting viewport width to device width and initial zoom to 1. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap CSS -->
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+
+    <!-- My CSS -->
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Google Fonts -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Roboto+Slab:wght@200;400;600;900&display=swap"
+        rel="stylesheet" />
+    <title>Bank App</title>
+</head>
+<body>
+    <h1 class="container main">Bank App</h1>
+    <h2 class="container balance pt-3 pb-3">Balance: </h2>
+    <div class="container input-area">
+        <input class="cause" id="cause" type="text" for="cause" placeholder="Enter the reason of your income/expense">
+        <div class="input-area-II">
+            <input class="amount" id="amount" type="number" for="amount" placeholder="Enter the amount of money you want to withdraw/deposit" min="1">
+        </div>
+        <div class="add-income-background">
+            <button class="add-income" onclick="myfunction()" type="button">Add Income</button> 
+        </div>
+        <div class="add-expense-background">
+            <button class="add-expense" onclick="myfunction()" type="button">Add Expense</button>
+        </div>
+    </div>
+    <div class="container total-area">
+        <div class="container mt-3 total-income-background">
+            <h3 class="total-income pt-3 pb-3">Total Income</h2>
+        </div>
+        <div class="container mt-3 total-expense-background">
+            <h3 class="total-expense pt-3 pb-3">Total Expense</h2>
+        </div>
+    </div>
+    <div class="container transactions-area">
+        <div class="container mt-3 income-transactions-background">
+            <h4 class="income-transactions pt-3">Income Transactions</h4>
+            <hr>
+        </div>
+        <div class="container mt-3 expense-transactions-background">
+            <h4 class="expense-transactions pt-3">Expense Transactions</h4>
+            <hr>
+        </div>
+    </div>
+</body>
+</html>
